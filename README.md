@@ -2,6 +2,8 @@
 
 An enterprise-style personal profile and portfolio website for **Nathan Lam** (AI Engineer & Research Assistant, Hong Kong), built from scratch with **React 19**, **TypeScript**, **Vite 6**, and **Tailwind CSS v4**.
 
+https://nathan00yiu.github.io/myprofolov2/
+
 ## Features
 
 - **Light & dark themes** with `localStorage` persistence, system color-scheme fallback, and flash-free initialization in `index.html`.
